@@ -45,28 +45,28 @@ The global log management and telemetry pipeline market is estimated at **$4.5B+
 
 ## 🛠️ Open-Source GitHub Projects
 
-- **[Vector](https://github.com/vectordotdev/vector)** [![GitHub stars](https://img.shields.io/github/stars/vectordotdev/vector?style=social&color=white)](https://github.com/vectordotdev/vector/stargazers)  
+- **[Vector](https://github.com/vectordotdev/vector)** [![GitHub_Stars](https://img.shields.io/github/stars/vectordotdev/vector?style=social&color=white)](https://github.com/vectordotdev/vector/stargazers)  
   **High-performance observability data pipeline**—written in Rust, maintained by Datadog's Community Open Source Engineering team. **Performance**: benchmarked at **76.7 MiB/s file-to-TCP** and **69.9 MiB/s TCP-to-TCP**—up to **10× faster than every alternative**. **End-to-end**: deploys as agent or aggregator; collects, transforms, and routes logs and metrics to any vendor. **Reliability**: disk buffer persistence, file rotation handling, process signals, and JSON handling verified in correctness tests. **Best for**: teams wanting a high-performance, vendor-neutral pipeline with Rust reliability.
 
-- **[Logstash](https://github.com/elastic/logstash)** [![GitHub stars](https://img.shields.io/github/stars/elastic/logstash?style=social&color=white)](https://github.com/elastic/logstash/stargazers)  
+- **[Logstash](https://github.com/elastic/logstash)** [![GitHub_Stars](https://img.shields.io/github/stars/elastic/logstash?style=social&color=white)](https://github.com/elastic/logstash/stargazers)  
   **Elastic Stack's transformation backbone**—Java-based server-side pipeline with **deepest processing catalog**: Grok pattern matching, conditional branching, and hundreds of input/filter/output integrations. **Best for**: centralized aggregation tier for complex parsing before shipping to Elasticsearch or OpenSearch.
 
-- **[Fluentd](https://github.com/fluent/fluentd)** [![GitHub stars](https://img.shields.io/github/stars/fluent/fluentd?style=social&color=white)](https://github.com/fluent/fluentd/stargazers)  
+- **[Fluentd](https://github.com/fluent/fluentd)** [![GitHub_Stars](https://img.shields.io/github/stars/fluent/fluentd?style=social&color=white)](https://github.com/fluent/fluentd/stargazers)  
   **CNCF graduated unified logging tier**—Ruby- and C-based log aggregator with **1,000+ community plugins**. **Standardizes structured JSON records** across disparate applications and cloud providers with pluggable buffering and fallback routing. **Best for**: legacy and multi-source log pipelines needing Ruby ecosystem plugins.
 
-- **[Redpanda Connect](https://github.com/redpanda-data/connect)** [![GitHub stars](https://img.shields.io/github/stars/redpanda-data/connect?style=social&color=white)](https://github.com/redpanda-data/connect/stargazers)  
+- **[Redpanda Connect](https://github.com/redpanda-data/connect)** [![GitHub_Stars](https://img.shields.io/github/stars/redpanda-data/connect?style=social&color=white)](https://github.com/redpanda-data/connect/stargazers)  
   **Declarative stream processor in Go (formerly Benthos)**—resilient, zero-external-dependency pipeline with declarative YAML configurations and the Bloblang mapping language. **Best for**: teams wanting a lightweight, declarative stream processor for log routing and transformation.
 
-- **[Fluent Bit](https://github.com/fluent/fluent-bit)** [![GitHub stars](https://img.shields.io/github/stars/fluent/fluent-bit?style=social&color=white)](https://github.com/fluent/fluent-bit/stargazers)  
+- **[Fluent Bit](https://github.com/fluent/fluent-bit)** [![GitHub_Stars](https://img.shields.io/github/stars/fluent/fluent-bit?style=social&color=white)](https://github.com/fluent/fluent-bit/stargazers)  
   **CNCF lightweight C collector for Kubernetes and edge**—minimal memory footprint (**~15–30 MB**) and high event throughput (**31,300+ logs/second**). **Plugins**: 70+ built-in for Inputs, Filters, Outputs; SQL stream processing; built-in TLS/SSL; Prometheus and OpenTelemetry compatible. **Best for**: Kubernetes DaemonSets and resource-constrained environments needing lightweight log collection.
 
-- **[OpenTelemetry Collector](https://github.com/open-telemetry/opentelemetry-collector-contrib)** [![GitHub stars](https://img.shields.io/github/stars/open-telemetry/opentelemetry-collector-contrib?style=social&color=white)](https://github.com/open-telemetry/opentelemetry-collector-contrib/stargazers)  
+- **[OpenTelemetry Collector](https://github.com/open-telemetry/opentelemetry-collector-contrib)** [![GitHub_Stars](https://img.shields.io/github/stars/open-telemetry/opentelemetry-collector-contrib?style=social&color=white)](https://github.com/open-telemetry/opentelemetry-collector-contrib/stargazers)  
   **Vendor-neutral telemetry pipeline**—receives logs, traces, and metrics over OTLP and exports to any backend, with `filelog`, `journald`, and `syslog` receivers. **Best for**: teams wanting a unified pipeline for all telemetry signals.
 
-- **[Grafana Alloy](https://github.com/grafana/alloy)** [![GitHub stars](https://img.shields.io/github/stars/grafana/alloy?style=social&color=white)](https://github.com/grafana/alloy/stargazers)  
+- **[Grafana Alloy](https://github.com/grafana/alloy)** [![GitHub_Stars](https://img.shields.io/github/stars/grafana/alloy?style=social&color=white)](https://github.com/grafana/alloy/stargazers)  
   **OpenTelemetry Collector distribution with native Prometheus pipelines**—one collector for metrics, logs, and traces with Grafana ecosystem integration. **Best for**: Grafana-centric teams wanting a unified collector.
 
-- **[Hallow](https://github.com/surya-koritala/Hallow)** [![GitHub stars](https://img.shields.io/github/stars/surya-koritala/Hallow?style=social&color=white)](https://github.com/surya-koritala/Hallow/stargazers)  
+- **[Hallow](https://github.com/surya-koritala/Hallow)** [![GitHub_Stars](https://img.shields.io/github/stars/surya-koritala/Hallow?style=social&color=white)](https://github.com/surya-koritala/Hallow/stargazers)  
   **Ultra-fast telemetry router claiming 95% bill reduction**—sits in front of Splunk, Datadog, and Elastic; sends only logs that matter while keeping all logs in your own storage (S3 at ~2 cents/GB/month). **Performance claims**: **11.3M logs/sec on two cores** (short logs), **3.4M logs/sec on 8 cores** (Kubernetes logs). **Best for**: teams wanting extreme throughput with cost reduction.
 
 - **[CalmLogs](https://www.npmjs.com/package/calmlogs)**  
