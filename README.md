@@ -1,6 +1,6 @@
 # Awesome-Serverless-Log-Forwarding
 
-# Top Serverless Log Forwarding Ecosystem
+## Top Serverless Log Forwarding Ecosystem
 
 **Curated List of SaaS Products & Open-Source GitHub Projects**  
 *Focused on Event-Driven Log Shipping, Telemetry Pipelines & Self-Hosted Forwarders*  
